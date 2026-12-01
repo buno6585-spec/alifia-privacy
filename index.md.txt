@@ -1,0 +1,23 @@
+# Gizlilik Politikası (Privacy Policy)
+
+**Son Güncelleme:** 1 Aralık 2026
+
+Bu Gizlilik Politikası, **[Uygulama Adı]** mobil uygulamasının ("Uygulama") kullanıcı ve çocuk gizliliğini nasıl koruduğunu açıklar.
+
+## 1. Toplanan Veriler ve Mikrofon Kullanımı
+Uygulamamız çocukların güvenliği ve gizliliği esas alınarak tasarlanmıştır:
+* **Ses Verileri (Mikrofon):** Uygulama içindeki "Canlı Pedagog" özelliği yalnızca çocuk konuşma butonunu aktif ettiğinde cihazın mikrofonuna erişir. Ses verileri yalnızca anlık yapay zekâ yanıtı üretmek amacıyla şifreli bağlantı üzerinden işlenir; sunucularımızda veya üçüncü taraf veri tabanlarında **kesinlikle kaydedilmez, depolanmaz ve profil oluşturmak için kullanılmaz.**
+* **Çizim Verileri:** Tuval üzerinde yapılan çizimler yalnızca oturum süresince anlık pedagojik geri bildirim sağlamak amacıyla işlenir ve dış sunucularda saklanmaz.
+* **Kişisel Bilgiler:** Uygulamamız çocuklardan ad, soyad, adres, telefon numarası veya konum bilgisi talep etmez.
+
+## 2. Çocukların Gizliliği (COPPA ve Google Play Aile Politikası)
+Uygulamamız Google Play Aile Politikası ve çocuk gizliliği standartlarına tam uyumludur. Uygulama içerisinde çocuklara yönelik davranışsal reklamcılık, üçüncü taraf reklam ağları veya izinsiz dış bağlantılar bulunmaz. Uygulama ayarları ve çıkış işlemleri Ebeveyn Kilidi ile korunmaktadır.
+
+## 3. Üçüncü Taraf Hizmetler
+Canlı sesli etkileşim ve görsel geri bildirim altyapısı için güvenli bulut yapay zekâ API'leri (Google Gemini API) kullanılmaktadır. Bu servisler yalnızca anlık yanıt üretimi için kullanılır ve çocuklara ait verileri reklam veya ticari amaçlarla işlemez.
+
+## 4. Veri Güvenliği ve Ebeveyn Hakları
+Ebeveynler uygulama verileri veya gizlilik politikası ile ilgili her türlü soru ve talepleri için bizimle iletişime geçebilirler.
+
+## 5. İletişim
+Sorularınız için: **[E-posta Adresin]**
